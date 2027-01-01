@@ -41,8 +41,8 @@ const api = loadUserscriptApi();
 
 describe('userscript metadata and release-please markers', () => {
   it('contains valid UserScript boundaries and required directives', () => {
-    assert.ok(scriptSource.startsWith('// ==UserScript==\n'), 'Must start with ==UserScript==');
-    assert.ok(scriptSource.includes('\n// ==/UserScript==\n'), 'Must close with ==/UserScript==');
+    assert.match(scriptSource, /^\/\/ ==UserScript==\r?\n/, 'Must start with ==UserScript==');
+    assert.match(scriptSource, /\r?\n\/\/ ==\/UserScript==\r?\n/, 'Must close with ==/UserScript==');
     for (const directive of ['@name', '@namespace', '@description', '@license         MIT', '@match', '@grant           none']) {
       assert.ok(scriptSource.includes(`// ${directive}`), `Missing directive: ${directive}`);
     }
