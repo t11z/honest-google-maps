@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Sicherheitslücke vertraulich melden
+    url: https://github.com/t11z/honest-google-maps/security/advisories/new
+    about: Für sicherheitsrelevante Probleme bitte keinen öffentlichen Issue anlegen.

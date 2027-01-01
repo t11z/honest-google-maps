@@ -1,0 +1,52 @@
+name: Fehlerbericht
+description: Ein Problem bei der Erkennung, Berechnung oder Darstellung auf Google Maps melden.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bitte hänge **keine** vollständigen HTML-Dumps (`dom.txt`, `dom.html`) oder `.har`-Dateien mit persönlichen Google-Kontodaten (E-Mail, gespeicherte Listen, Cookies) an. Kürze Ausschnitte auf den reinen Bewertungs- und Hinweisblock.
+  - type: textarea
+    id: description
+    attributes:
+      label: Was passiert?
+      description: Kurze Beschreibung des Fehlers und des erwarteten Verhaltens.
+    validations:
+      required: true
+  - type: input
+    id: notice-text
+    attributes:
+      label: Genauer Wortlaut des Diffamierungs-Hinweises
+      placeholder: "z. B. 101 bis 150 Bewertungen aufgrund von Beschwerden wegen Diffamierung entfernt."
+    validations:
+      required: false
+  - type: dropdown
+    id: language
+    attributes:
+      label: Google-Maps-Sprache
+      options:
+        - Deutsch (de)
+        - Englisch (en)
+        - Andere
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser und Userscript-Manager
+      placeholder: "z. B. Chrome 134, Tampermonkey 5.3"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Script-Version
+      placeholder: "z. B. 1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: snippet
+    attributes:
+      label: Gekürzter DOM-Ausschnitt oder Konsolenfehler (optional)
+      render: html

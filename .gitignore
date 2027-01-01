@@ -1,0 +1,18 @@
+# Local DOM dumps and network captures (may contain personal session/account data)
+dom.txt
+dom.html
+*.dom.html
+*.har
+*.mhtml
+
+# Node / tooling
+node_modules/
+npm-debug.log*
+coverage/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

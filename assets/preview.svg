@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 412" width="760" height="412" font-family="Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <pattern id="hgm-stripe" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#ea6b60"/>
+      <rect width="4.5" height="8" fill="#d93025"/>
+    </pattern>
+    <path id="star-shape" d="M7 10.07L10.61 12.25l-.96-4.1L12.83 5.4l-4.19-.36L7 1.17 5.36 5.04l-4.19.36 3.18 2.75-.96 4.1z"/>
+    <clipPath id="fg-clip">
+      <rect x="0" y="0" width="70.35" height="16"/>
+    </clipPath>
+    <filter id="card-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000000" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Outer panel frame -->
+  <rect x="12" y="10" width="736" height="390" rx="14" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#card-shadow)"/>
+
+  <!-- Header & tabs -->
+  <text x="34" y="42" font-size="18" font-weight="600" fill="#202124">Beispiel-Bistro</text>
+  <text x="642" y="41" font-size="11.5" fill="#5f6368">Beispielansicht</text>
+  <line x1="12" y1="56" x2="748" y2="56" stroke="#e8eaed" stroke-width="1"/>
+
+  <g font-size="13" font-weight="500">
+    <text x="48" y="79" fill="#5f6368">Übersicht</text>
+    <text x="150" y="79" fill="#5f6368">Speisekarte</text>
+    <rect x="242" y="56" width="110" height="36" fill="#e8f3f4"/>
+    <text x="260" y="79" fill="#01727b" font-weight="600">Rezensionen</text>
+    <rect x="242" y="89" width="110" height="3" rx="1.5" fill="#01727b"/>
+    <text x="380" y="79" fill="#5f6368">Info</text>
+  </g>
+  <line x1="12" y1="92" x2="748" y2="92" stroke="#e8eaed" stroke-width="1"/>
+
+  <!-- Histogram (left) -->
+  <g transform="translate(34, 114)" font-size="12.5" fill="#3c4043">
+    <!-- Row 5 -->
+    <text x="0" y="11" font-weight="500">5</text>
+    <rect x="22" y="3" width="440" height="8" rx="4" fill="#f1f3f4"/>
+    <rect x="22" y="3" width="440" height="8" rx="4" fill="#fbbc04"/>
+    <text x="472" y="11" font-size="11" fill="#70757a">1.333</text>
+
+    <!-- Row 4 -->
+    <text x="0" y="35" font-weight="500">4</text>
+    <rect x="22" y="27" width="440" height="8" rx="4" fill="#f1f3f4"/>
+    <rect x="22" y="27" width="56.4" height="8" rx="4" fill="#fbbc04"/>
+    <text x="472" y="35" font-size="11" fill="#70757a">171</text>
+
+    <!-- Row 3 -->
+    <text x="0" y="59" font-weight="500">3</text>
+    <rect x="22" y="51" width="440" height="8" rx="4" fill="#f1f3f4"/>
+    <rect x="22" y="51" width="5.3" height="8" rx="4" fill="#fbbc04"/>
+    <text x="472" y="59" font-size="11" fill="#70757a">16</text>
+
+    <!-- Row 2 -->
+    <text x="0" y="83" font-weight="500">2</text>
+    <rect x="22" y="75" width="440" height="8" rx="4" fill="#f1f3f4"/>
+    <rect x="22" y="75" width="4.6" height="8" rx="4" fill="#fbbc04"/>
+    <text x="472" y="83" font-size="11" fill="#70757a">14</text>
+
+    <!-- Row 1 (original + striped removed extension) -->
+    <text x="0" y="107" font-weight="500">1</text>
+    <rect x="22" y="99" width="440" height="8" rx="4" fill="#f1f3f4"/>
+    <rect x="22" y="99" width="6.3" height="8" rx="4" fill="#fbbc04"/>
+    <rect x="28.3" y="99" width="41.4" height="8" rx="0" fill="url(#hgm-stripe)"/>
+    <rect x="66" y="99" width="3.7" height="8" rx="1.8" fill="url(#hgm-stripe)"/>
+    <text x="76" y="107" font-size="11" font-weight="600" fill="#c5221f">+125,5 entfernt (1★)</text>
+    <text x="472" y="107" font-size="11" fill="#70757a">19</text>
+  </g>
+
+  <!-- Rating summary (right) -->
+  <g transform="translate(634, 114)" text-anchor="middle">
+    <text x="0" y="9" font-size="13" fill="#70757a" text-decoration="line-through">4,8</text>
+    <text x="0" y="48" font-size="42" font-weight="500" fill="#c5221f" letter-spacing="-0.5">4,5</text>
+
+    <!-- Fractional 5 stars (4.51 / 5 = 90.2%) -->
+    <g transform="translate(-39, 55)">
+      <g fill="#dadce0">
+        <use href="#star-shape" x="0"/>
+        <use href="#star-shape" x="16"/>
+        <use href="#star-shape" x="32"/>
+        <use href="#star-shape" x="48"/>
+        <use href="#star-shape" x="64"/>
+      </g>
+      <g fill="#c5221f" clip-path="url(#fg-clip)">
+        <use href="#star-shape" x="0"/>
+        <use href="#star-shape" x="16"/>
+        <use href="#star-shape" x="32"/>
+        <use href="#star-shape" x="48"/>
+        <use href="#star-shape" x="64"/>
+      </g>
+    </g>
+
+    <rect x="-49" y="75" width="98" height="19" rx="9.5" fill="#fce8e6" stroke="#f2b8b5" stroke-width="1"/>
+    <text x="0" y="88.5" font-size="11" font-weight="600" fill="#c5221f">4,51 ★ (−0,29)</text>
+
+    <text x="0" y="109" font-size="11.5" fill="#5f6368">1.553 Berichte</text>
+    <text x="0" y="124" font-size="11" font-weight="500" fill="#c5221f">+ ~125,5 entfernt (1★)</text>
+    <text x="0" y="138" font-size="11" fill="#5f6368">= ~1.678,5 gesamt</text>
+  </g>
+
+  <!-- Google defamation notice box -->
+  <rect x="34" y="242" width="526" height="44" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1"/>
+  <circle cx="56" cy="264" r="9.5" fill="none" stroke="#5f6368" stroke-width="1.5"/>
+  <rect x="55" y="262.5" width="2" height="6.5" rx="1" fill="#5f6368"/>
+  <circle cx="56" cy="259" r="1.2" fill="#5f6368"/>
+  <text x="76" y="268" font-size="12.5" fill="#202124">101 bis 150 Bewertungen aufgrund von Beschwerden wegen Diffamierung entfernt.</text>
+
+  <!-- Injected breakdown card -->
+  <rect x="34" y="298" width="692" height="86" rx="8" fill="#fff5f4" stroke="#ecc8c4" stroke-width="1"/>
+  <rect x="34" y="298" width="4.5" height="86" rx="2" fill="#c5221f"/>
+
+  <text x="52" y="319" font-size="13" font-weight="600" fill="#c5221f">Bereinigte Bewertung (1★-Gegenrechnung)</text>
+  <rect x="652" y="305" width="58" height="19" rx="9.5" fill="#fce8e6" stroke="#f2b8b5" stroke-width="1"/>
+  <text x="681" y="318.5" font-size="11" font-weight="600" fill="#c5221f" text-anchor="middle">−0,29 ★</text>
+
+  <rect x="52" y="328" width="658" height="24" rx="5" fill="#000000" fill-opacity="0.04"/>
+  <text x="62" y="344" font-size="12" font-weight="500" fill="#202124">Offiziell 4,8 ★ (exakt 4,79 ★)  →  Bereinigt 4,51 ★ (gerundet 4,5 ★)</text>
+
+  <text x="52" y="369" font-size="11.5" fill="#5f6368">1-Stern-Bewertungen: ~144,5 statt 19 (Löschquote 7,5 %)  ·  Spanne (101–150 je 1★): 4,46 ★ bis 4,56 ★</text>
+  <text x="710" y="369" font-size="11" fill="#5f6368" text-anchor="end">(7.444 ★ + 125,5 × 1 ★) ÷ 1.678,5 = 4,51 ★</text>
+</svg>

@@ -1,0 +1,19 @@
+name: Funktionswunsch
+description: Eine Verbesserung, neue Sprache oder Einstellungsoption vorschlagen.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Welches Problem soll gelöst werden?
+      description: Beschreibe den Anwendungsfall kurz und konkret.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Vorgeschlagene Lösung
+      description: Wie soll sich das Script verhalten?
+    validations:
+      required: true
